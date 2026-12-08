@@ -45,8 +45,10 @@
 ###   6.	Close the doors of the 3d printer.
 ###   7.	Open the file from the USB storage and select the Print option.
 
-## Output:<img width="1627" height="697" alt="Screenshot 2026-12-07 081224" src="https://github.com/user-attachments/assets/227ad180-7cec-4f29-8246-0b47e045a0d4" />
-<img width="1013" height="690" alt="Screenshot 2026-12-07 081445" src="https://github.com/user-attachments/assets/5e1cdb4c-72dc-4dd3-8330-876485e55c51" />
+## Output:<img width="1022" height="766" alt="image" src="https://github.com/user-attachments/assets/49bff62d-ea61-4e06-8c5c-ea69491961ec" />
+<img width="1022" height="766" alt="image" src="https://github.com/user-attachments/assets/27781b2f-d38f-4bbb-96e7-e819c255824b" />
+<img width="1255" height="637" alt="image" src="https://github.com/user-attachments/assets/bef3861c-7096-4bad-9bf9-c774eb206e22" />
+<img width="782" height="451" alt="image" src="https://github.com/user-attachments/assets/9e837ef0-9ef4-4671-a5e8-ce06848552d6" />
 
 
 
